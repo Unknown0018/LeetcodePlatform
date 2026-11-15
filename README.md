@@ -1,4 +1,4 @@
-# LeetCode Platform
+# Online Coding Platform:CodingArena 
 
 A full-stack coding platform inspired by LeetCode where users can practice Data Structures & Algorithms problems, run and submit code, get AI-powered help, and watch video editorials.
 
