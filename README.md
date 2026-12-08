@@ -52,40 +52,5 @@ LeetcodePlatform/
 ├── frontend/          # React + Vite application
 └── backend/           # Node.js + Express API
 text---
-
-## 🚀 Getting Started
-
-### Prerequisites
-- Node.js (v18 or higher)
-- MongoDB
-- Redis
-- Judge0 API key
-- Google Gemini API key
-- Cloudinary account
-
-### 1. Clone the repository
-
-```bash
-git clone https://github.com/Ayush-121/LeetcodePlatform.git
-cd LeetcodePlatform
-2. Backend Setup
-Bashcd backend
-npm install
-Create a .env file inside the backend folder and add the required keys, then run:
-Bashnpm start
-3. Frontend Setup
-Bashcd frontend
-npm install
-npm run dev
-
-🔑 Environment Variables
-Create a .env file in the backend folder with the following keys:
-
-DB_CONNECT_STRING
-JWT_KEY
-REDIS_PASS
-JUDGE0_KEY
-GEMINI_KEY
-CLOUDINARY_CLOUD_NAME
 CLOUDINARY_API_KEY
 CLOUDINARY_API_SECRET
